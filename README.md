@@ -7,8 +7,6 @@ Aplikasi web scraping berbasis Python dan Selenium untuk mengambil data produk b
 ## Anggota Kelompok (Kelompok ...)
 1. **Devina Meilina Agustin** - NIM: 2504010036 (Kontribusi: Pembuatan skrip web scraping dinamis `scraper.py`)
 2. **Muhammad Hasyim** - NIM: 2504010032 (Kontribusi: Perancangan struktur database SQLite `database.py`)
-3. **Nama Anggota 3** - NIM (Kontribusi: Pembuatan sistem autentikasi login `auth.py` & tampilan dashboard `app.py`)
-4. **Nama Anggota 4** - NIM (Kontribusi: Penyusunan dokumentasi proyek & pengujian aplikasi)
 
 ---
 
